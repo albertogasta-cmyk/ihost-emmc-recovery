@@ -1,0 +1,6 @@
+# READ ONLY U-Boot commands: nothing is changed
+version
+help
+printenv
+mmc info
+part list mmc 0

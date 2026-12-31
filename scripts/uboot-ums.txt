@@ -1,0 +1,3 @@
+# Shows the internal memory (eMMC) to the computer as a USB disk, through the iHost USB-C port.
+# The command itself writes nothing. It stays active until the power is removed.
+ums 0 mmc 0

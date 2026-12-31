@@ -1,0 +1,7 @@
+# Memory dumps and logs contain tokens, keys, MAC addresses and device lists: never publish them
+*.img
+*.log
+*.bin
+.DS_Store
+__pycache__/
+.claude/
